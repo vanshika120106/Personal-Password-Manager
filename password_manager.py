@@ -33,6 +33,7 @@ while True:
         site = input("Enter webite: ")
         pwd = input("Enter password: ")
 
+
         passwords[site] = pwd
 
         with open("passwords.txt", "a") as file:
